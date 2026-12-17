@@ -36,9 +36,9 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            tapping-term-ms = <300>;
-            quick-tap-ms = <300>;
-            require-prior-idle-ms = <300>;
+            tapping-term-ms = <280>;
+            quick-tap-ms = <280>;
+            require-prior-idle-ms = <280>;
             flavor = "tap-preferred";
         };
     };
@@ -57,11 +57,11 @@
             //               | GUI | ALT  | CTRL | LOWER|  ENTER |  | SPACE | RAISE| CTRL  | ALT   | GUI  |
 
             bindings = <
-&kp GRAVE  &kp N1          &kp N2          &kp N3            &kp N4              &kp N5                               &kp N6  &kp N7              &kp N8            &kp N9          &kp N0             &none
-&kp ESC    &kp Q           &kp W           &kp E             &kp R               &kp T                                &kp Y   &kp U               &kp I             &kp O           &kp P              &kp BSPC
-&kp TAB    &hm LEFT_GUI A  &hm LEFT_ALT S  &hm LEFT_SHIFT D  &hm LEFT_CONTROL F  &kp G                                &kp H   &hm LEFT_CONTROL J  &hm LEFT_SHIFT K  &hm LEFT_ALT L  &hm LEFT_GUI SEMI  &kp SQT
-&kp TILDE  &kp Z           &kp X           &kp C             &kp V               &kp B   &kp C_MUTE    &kp C_MUTE     &kp N   &kp M               &kp COMMA         &kp DOT         &kp FSLH           &none
-                           &none           &none             &mo 4               &mo 1   &kp SPACE     &kp BACKSPACE  &mo 2   &kp ENTER           &none             &none
+&kp GRAVE  &none           &none           &none             &none               &none                               &none  &none               &none             &none           &none              &none
+&kp ESC    &kp Q           &kp W           &kp E             &kp R               &kp T                               &kp Y  &kp U               &kp I             &kp O           &kp P              &none
+&kp TAB    &hm LEFT_GUI A  &hm LEFT_ALT S  &hm LEFT_SHIFT D  &hm LEFT_CONTROL F  &kp G                               &kp H  &hm LEFT_CONTROL J  &hm LEFT_SHIFT K  &hm LEFT_ALT L  &hm LEFT_GUI SEMI  &kp SQT
+&kp TILDE  &kp Z           &kp X           &kp C             &kp V               &kp B  &kp C_MUTE    &kp C_MUTE     &kp N  &kp M               &kp COMMA         &kp DOT         &kp FSLH           &none
+                           &none           &none             &mo 4               &mo 1  &kp SPACE     &kp BACKSPACE  &mo 2  &kp ENTER           &none             &none
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -100,11 +100,11 @@
             //                |      |       |       |      |      |  |      |      |      |       |      |
 
             bindings = <
-&none   &none                &none               &none              &none                    &none                         &trans          &mkp LCLK       &mkp RCLK     &trans           &trans  &trans
-&trans  &kp INS              &kp PSCRN           &kp K_CMENU        &trans                   &trans                        &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &none   &trans
-&trans  &hm LEFT_GUI K_COPY  &hm LEFT_ALT K_CUT  &hm LSHFT K_PASTE  &hm LEFT_CONTROL K_UNDO  &kp DEL                       &kp LEFT_ARROW  &kp DOWN        &kp UP_ARROW  &kp RIGHT        &none   &kp BSPC
-&trans  &none                &none               &none              &none                    &trans      &trans    &trans  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &trans  &trans
-                             &trans              &trans             &trans                   &bt BT_NXT  &trans    &trans  &bt BT_PRV      &trans          &trans        &trans
+&none   &none                 &none                 &none              &none                     &none                         &trans          &mkp LCLK       &mkp RCLK     &trans           &trans  &trans
+&trans  &kp INS               &kp PSCRN             &kp K_CMENU        &trans                    &trans                        &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_UP  &mmv MOVE_RIGHT  &none   &trans
+&trans  &hm (LEFT_GUI) LC(C)  &hm (LEFT_ALT) LC(X)  &hm (LSHFT) LC(V)  &hm (LEFT_CONTROL) LC(Z)  &kp DEL                       &kp LEFT_ARROW  &kp DOWN        &kp UP_ARROW  &kp RIGHT        &none   &kp BSPC
+&trans  &none                 &none                 &none              &none                     &trans      &trans    &trans  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &trans  &trans
+                              &trans                &trans             &trans                    &bt BT_NXT  &trans    &trans  &bt BT_PRV      &trans          &trans        &trans
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
@@ -130,11 +130,11 @@
 
         numpad {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans        &trans        &trans        &trans        &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &trans        &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                    &kp NUMBER_0  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans        &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans  &trans
-                &trans  &trans  &trans  &trans  &trans    &trans  &trans        &trans        &trans        &trans
+&none  &none  &none  &none  &none  &none                  &none         &none         &none         &none         &none  &none
+&none  &none  &none  &none  &none  &none                  &none         &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &none  &none
+&none  &none  &none  &none  &none  &none                  &kp NUMBER_0  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &none  &none
+&none  &none  &none  &none  &none  &none  &none    &none  &none         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &none  &none
+              &none  &none  &none  &none  &none    &none  &none         &none         &none         &none
             >;
         };
     };
