@@ -46,14 +46,19 @@
     combos {
         compatible = "zmk,combos";
 
-        grave {
-            bindings = <&kp GRAVE>;
+        apostrophe {
+            bindings = <&kp APOS>;
             key-positions = <32 33>;
         };
 
         tilde {
             bindings = <&kp TILDE>;
             key-positions = <31 32>;
+        };
+
+        grave {
+            bindings = <&kp GRAVE>;
+            key-positions = <45 46>;
         };
     };
 
